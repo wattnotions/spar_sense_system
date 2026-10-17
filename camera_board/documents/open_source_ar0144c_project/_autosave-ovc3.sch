@@ -2,7 +2,7 @@
 	(version 20231120)
 	(generator "eeschema")
 	(generator_version "8.0")
-	(uuid "1309f399-7d72-4097-b027-4c1fefd6f512")
+	(uuid "fe75a8cd-17a7-4e61-9f11-e851918fa0ca")
 	(paper "A4")
 	(title_block
 		(title "ovc3")
@@ -232,7 +232,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(reference "LOGO1")
 					(unit 1)
 				)
@@ -271,7 +271,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "2")
 				)
 			)
@@ -309,7 +309,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "3")
 				)
 			)
@@ -347,7 +347,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "4")
 				)
 			)
@@ -385,7 +385,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "5")
 				)
 			)
@@ -423,7 +423,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "6")
 				)
 			)
@@ -461,7 +461,7 @@
 		)
 		(instances
 			(project "ovc3"
-				(path "/1309f399-7d72-4097-b027-4c1fefd6f512"
+				(path "/fe75a8cd-17a7-4e61-9f11-e851918fa0ca"
 					(page "7")
 				)
 			)
