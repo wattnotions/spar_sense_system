@@ -1,0 +1,36 @@
+# Altium local history, previews, and logs
+**/History/
+**/__Previews/
+**/Project Logs for */
+**/Project Outputs for */
+**/Generated/
+
+# Altium generated project state and reports
+*.PrjPcbStructure
+*.DsnWrkStructure
+*.PrjPcbLogs
+*.PrjPcbVariants
+*.DsnWrkVariants
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+*.log
+*.REP
+
+# Altium automatic backup archives
+*.SchDoc.Zip
+*.PcbDoc.Zip
+*.SchLib.Zip
+*.PcbLib.Zip
+*.PrjPcb.Zip
+*.OutJob.Zip
+
+# Temporary and editor lock files
+~$*
+*.tmp
+*.bak
+*.autosave
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
